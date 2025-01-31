@@ -1,4 +1,6 @@
-Raha (Discordissa Raha#2105, sovellustunnus 1333058182792351744) on suomalainen Discord-keskustelualustalla chatbotti. Siihen viitataan myöhemmin myös nimellä "Botti".
+Julkaistu 31. tammikuuta 2025
+
+Raha (Discordissa Raha#2105, sovellustunnus 1333058182792351744) on suomalainen Discord-keskustelualustalla toimiva chatbotti. Siihen viitataan myöhemmin myös nimellä "Botti".
 
 Käyttämällä Bottia hyväksyt nämä ehdot.
 
