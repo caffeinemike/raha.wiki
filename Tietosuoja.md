@@ -1,4 +1,4 @@
-Raha on suomenkielinen Discord-viestipalvelussa toimiva chatbotti. Siihen viitataan myöhemmin myös nimellä "Palvelu" tai "Botti". Tällä sivulla lukee, mitä tietoja Raha kerää käyttäjistään ja mihin niitä käytetään.
+Raha (Discordissa Raha#2105, sovellustunnus 1333058182792351744) on suomalainen Discord-keskustelualustalla toimiva chatbotti. Siihen viitataan myöhemmin myös nimellä "Palvelu" tai "Botti". Tällä sivulla lukee, mitä tietoja Raha kerää käyttäjistään ja mihin niitä käytetään.
 
 Käyttämällä Bottia hyväksyt nämä käytännöt.
 
